@@ -1,0 +1,26 @@
+{
+  "name": "BMSDarkLordReplica",
+  "repo": "BMSDarkLordReplica",
+  "version": "1.0.2",
+  "live": false,
+  "artifact": "artifacts/BMSDarkLordReplica-1.0.2.jar",
+  "sha256": "8f9038745e3c1e0fd9d4598c9e833b7864dbb82e77d3be4811dbe7d713d97c44",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "net/bms/replica/DarkLordReplica",
+      "source": "G:\\CodexWork\\dark-lord-double-armor-fix-20261128\\src\\net\\bms\\replica\\DarkLordReplica.java",
+      "sha256": "6ebc16c26a4c0e5b67febbb8696f4a4140976cfa5f7d18ffc700d9ae2a94cfbc",
+      "alternatives": [
+        "G:\\CodexWork\\fantasy-dark-lord-replica-20261128\\src\\net\\bms\\replica\\DarkLordReplica.java"
+      ]
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\CodexWork\\dark-lord-restore-original-20261129\\BMSDarkLordReplica-1.0.2.jar",
+    "G:\\CodexWork\\dark-lord-double-armor-fix-20261128\\BMSDarkLordReplica-1.0.2.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

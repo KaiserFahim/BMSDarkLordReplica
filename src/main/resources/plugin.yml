@@ -1,0 +1,13 @@
+name: BMSDarkLordReplica
+version: 1.0.2
+main: net.bms.replica.DarkLordReplica
+api-version: '26.2'
+depend: [BMSCapes, packetevents]
+description: Dark Lord native armor with raised shoulder and cloth details.
+commands:
+  bmsreplica:
+    description: Inspect or toggle the Dark Lord visual renderer.
+    permission: bms.replica.admin
+permissions:
+  bms.replica.admin:
+    default: op
